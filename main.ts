@@ -291,8 +291,8 @@ function buildPruning() {
 }
 
 // ---- Search: IDA* two-phase, fixed move order, node budget -----------------
-const BUDGET_CUBE = 20000000;
-const BUDGET_ATTEMPT = 16000000;
+const BUDGET_CUBE = 15000000;
+const BUDGET_ATTEMPT = 12000000;
 const BUDGET = Symbol('budget');
 let nodesCube = 0;
 let nodesAttempt = 0;
